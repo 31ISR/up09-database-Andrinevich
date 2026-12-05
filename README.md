@@ -12,7 +12,7 @@ REST API для управления проектами и задачами (Exp
 
 ```bash
 npm install
-npm start        # или npm run dev для автоперезапуска
+npm start        
 ```
 
 Сервер стартует на порту 3000 (или `PORT` из окружения).
