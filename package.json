@@ -1,8 +1,8 @@
 {
-  "name": "up09-database-makarova",
+  "name": "up09-database-kutikov",
   "version": "1.0.0",
-  "description": "REST API для проектов и задач на Express и SQLite",
-  "main": "server.js",
+  "description": "- [Git](https://git-scm.com/)\r - [NodeJS](https://nodejs.org/en/download)\r - [VSCode](https://code.visualstudio.com/)",
+  "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js",
@@ -10,18 +10,20 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/31ISR/up09-database-makarova.git"
+    "url": "git+https://github.com/31ISR/up09-database-kutikov.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/31ISR/up09-database-makarova/issues"
+    "url": "https://github.com/31ISR/up09-database-kutikov/issues"
   },
-  "homepage": "https://github.com/31ISR/up09-database-makarova#readme",
+  "homepage": "https://github.com/31ISR/up09-database-kutikov#readme",
   "dependencies": {
+    "bcryptjs": "^3.0.3",
     "better-sqlite3": "^13.2.0",
-    "express": "^5.3.0"
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3"
   }
 }
